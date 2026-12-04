@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F3E9D8;
+}
+.container{
+    width: 85%;
+    margin: auto;
+}
+/* ____________________________________________________________________ */
+#Cart .container .title{
+    /* width: 80%; */
+    margin: 40px auto 20px;
+}
+#Cart .container .title p {
+    font-size: 13px;
+    color: #34423b;
+}
+
+#Cart .container .title a {
+    color: #34423b;
+    text-decoration: none;
+}
+
+#Cart .container .title h1 {
+    font-size: 28px;
+    margin-top: 15px;
+}
+#Cart .container .title i{
+    font-size: 10px;
+    color: #34423b;
+    margin: 0 5px;
+}
+/* _______________________________________________________ */
+#Cart .container .steps {
+    margin: 20px auto;
+    display: flex;
+}
+
+#Cart .container .steps .step {
+    width: 33.33%;
+    text-align: center;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #34423b;
+    color: #34423b;
+    font-size: 14px;
+}
+
+#Cart .container .steps .step.active {
+    color: #C5A46D;
+    border-bottom: 2px solid #C5A46D;
+    font-weight: bold;
+}
+/* ____________________________________________________________ */
+#Cart .container .cartitems {
+    /* width: 70%; */
+     flex: 7;
+    min-width: 0;
+}             
+/* ????????????? */
+
+#Cart .container .cart-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #072852;
+}
+
+#Cart .container .cart-item img {
+    width: 50px;
+    height: 75px;
+    object-fit: cover;
+}
+
+.book-info {
+    flex: 1;
+}
+
+.book-info h3 {
+    font-size: 15px;
+    margin: 0;
+}
+
+.book-info p {
+    font-size: 12px;
+    color: black;
+    margin-top: 5px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.quantity button,
+.remove {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    border: 1px solid #072852 ;
+    background-color: #071525;
+    color: white;
+    cursor: pointer;
+}
+
+.price {
+    color: #C5A46D;
+    font-size: 14px;
+    font-weight: bold;
+}
+/* ____________________________________________________________ */
+#Cart .container .content {
+    margin: 30px auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+#Cart .container .content .total {
+    /* width: 30%; */
+    background-color: #071525;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    flex: 3;
+}
+
+#Cart .container .content .total h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+#Cart .container .content .total .total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+#Cart .container .content .total hr {
+    border: none;
+    border-top: 1px solid #072852;
+    margin: 20px 0;
+}
+
+#Cart .container .content .total .final-total {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#Cart .container .content .total #total {
+    color: #c99135;
+}
+
+#Cart .container .content .total .checkout-btn {
+    display: block;
+    background-color: #c99135;
+    color: #101916;
+    text-align: center;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+#Cart .container .content .total .checkout-btn i {
+    margin-left: 5px;
+}
+
+#Cart .container .content .total .checkout-btn:hover {
+    background-color: #dfa746;
+}
+/* ________________________________________________________ */
+#Cart .container .empty {
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #071525;
+    border: 1px solid #072852;
+    border-radius: 10px;
+    box-sizing: border-box;
+    display: none;
+}
+
+#Cart .container .empty p {
+    color: white;
+    font-size: 15px;
+    margin: 0;
+}
+
+#Cart .container .empty a {
+    color: #C5A46D;
+    text-decoration: none;
+}
+
+#Cart .container .empty a:hover {
+    text-decoration: underline;
+}
